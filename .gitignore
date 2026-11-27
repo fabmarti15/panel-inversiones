@@ -1,0 +1,13 @@
+*
+!.gitignore
+!publico/
+!publico/**
+
+!index.html
+
+!.nojekyll
+CONTEXTO.md
+.DS_Store
+_to_delete/
+.tmp.drive*
+node_modules/
